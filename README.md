@@ -1,5 +1,7 @@
 # Software and Symbolic AI — Team 风味小吃 (Fengwei Xiaochi)
 
+Lexue link : https://lexue.bit.edu.cn/mod/forum/discuss.php?d=280832#p1145608
+
 **Final version: V3.1, 25 November 2026.** Course: Computer Science and Artificial Intelligence. Project title: *How Can Software Use Rules to Reach a Conclusion? An Introduction to Symbolic AI and Forward Chaining.*
 
 This repository holds the shared Markdown content for our module. Everything is written here first. The Study Guide and Test Bank, the PPT slides and the video tutorials are built from it, so the terms, examples and answers agree across all of them.
