@@ -1,7 +1,5 @@
 # Software and Symbolic AI — Team 风味小吃 (Fengwei Xiaochi)
 
-Lexue link : https://lexue.bit.edu.cn/mod/forum/discuss.php?d=280832#p1145608
-
 **Final version: V3.1, 25 November 2026.** Course: Computer Science and Artificial Intelligence. Project title: *How Can Software Use Rules to Reach a Conclusion? An Introduction to Symbolic AI and Forward Chaining.*
 
 This repository holds the shared Markdown content for our module. Everything is written here first. The Study Guide and Test Bank, the PPT slides and the video tutorials are built from it, so the terms, examples and answers agree across all of them.
@@ -97,7 +95,7 @@ All images and files use relative paths, so the repository also works as a downl
 | Material | Where |
 | :--- | :--- |
 | Full Study Guide and Test Bank | Submitted on Lexue as `风味小吃_Stage3_FinalStudyGuide_TestBank.zip`. `contents/study-guide.md` is its short copy. |
-| Video tutorials 01–08 (each 73–165 MB), with the Final Video Tutorial Guide | Too large for GitHub. Submitted individually on Lexue. Learner copies: [TEAM: add the class sharing-space link]. |
+| Video tutorials 01–08 (each 73–165 MB), with the Final Video Tutorial Guide | Too large for GitHub. Submitted individually on Lexue. Learner copies: https://lexue.bit.edu.cn/mod/forum/discuss.php?d=280832#p1145608. |
 | Optional game, *Rulebound* | https://claude.ai/artifact/6ijDz9ZTwsuW9NCvXZrn1M; an offline copy is in the Study Guide ZIP. |
 
 ## Opening the supporting materials
